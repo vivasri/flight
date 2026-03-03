@@ -1,0 +1,13 @@
+{
+    "name": "flight-booking-system",
+    "version": "1.0.0",
+    "description": "Integrated Flight Booking System",
+    "scripts": {
+        "backend": "cd backend && javac -d . models/*.java FlightSystem.java && java backend.FlightSystem",
+        "frontend": "cd frontend && npm run dev -- --open",
+        "dev": "npx concurrently \"npm run backend\" \"npm run frontend\""
+    },
+    "devDependencies": {
+        "concurrently": "^8.2.2"
+    }
+}
